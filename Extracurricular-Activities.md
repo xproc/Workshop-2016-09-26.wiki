@@ -6,7 +6,7 @@ We may already settle on a location for Sunday evening and perhaps make a reserv
 
 ## Candidate Locations
 
-* ??
+* http://koosjeamsterdam.nl/
 
 ## People interested in convivial activities on Sunday night
 
