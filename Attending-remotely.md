@@ -1,4 +1,4 @@
-Questions have been asked what we mean by “Can be attended online” on the inoficial and non-binding Lanyrd registration page, http://lanyrd.com/2016/xproc-workshop/
+Questions have been asked what we mean by “Can be attended online” on the unofficial and non-binding Lanyrd registration page, http://lanyrd.com/2016/xproc-workshop/
 
 In my [post to xproc-dev](https://lists.w3.org/Archives/Public/xproc-dev/2016Jul/0002.html) I (Gerrit) suggested that people who intend to attend online should click on “track this event” on Lanyrd, confident that we’ll be somehow be able to make remote attendance feasible in this day and age of Skype, Hangout, Periscope, or YouTube, with recording/streaming/conferencing devices in everybody’s pockets. 
 
