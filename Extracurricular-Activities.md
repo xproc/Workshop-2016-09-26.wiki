@@ -11,8 +11,10 @@ We may already settle on a location for Sunday evening and perhaps make a reserv
 ## People interested in convivial activities on Sunday night
 
 * Gerrit (from approx. 20:30)
+* Achim (from 20:00)
 
 ## People interested in convivial activities on Monday night
 
 * Gerrit
+* Achim
 
