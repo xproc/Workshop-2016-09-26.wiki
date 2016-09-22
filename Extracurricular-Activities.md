@@ -8,7 +8,7 @@ I (Gerrit) made a reservation at Café Koosje (link below). I suspected that you
 
 Many of us will stay until Tuesday so we can also discuss activities for Monday night. On Monday, XForms folk might already be in town and we can intermingle with them.
 
-## Location
+## Location (Sunday)
 
 * http://koosjeamsterdam.nl/
 
