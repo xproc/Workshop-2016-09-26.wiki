@@ -1,6 +1,6 @@
 # Extracurricular Activities
 
-Those who are interested in local specialties of the hop/barley kind and who also want to engage in p:input/p:output activities that may or may not be related to XProc are requested to express their interest on this page and also to suggest locations where we may conveniently indulge in said liquids and activities.
+Those who are interested in local specialties of the hop/barley kind and who also want to engage in p:input/p:output¹ activities that may or may not be related to XProc are requested to express their interest on this page and also to suggest locations where we may conveniently indulge in said liquids and activities.
 
 ***
 
@@ -27,3 +27,10 @@ Many of us will stay until Tuesday so we can also discuss activities for Monday 
 * Geert B.
 * Martin 
 
+```
+¹ <p:input port="mouth" media-types="food/* drink/*"/>
+  <p:output port="mouth²" media-types="text/spoken-language"/>
+  <p:input port="ear" media-types="text/spoken-language"/>
+² It is a static error (err:XS0011) to identify two ports 
+  with the same name on the same step.
+```
