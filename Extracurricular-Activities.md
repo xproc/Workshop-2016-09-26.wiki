@@ -23,4 +23,5 @@ Many of us will stay until Tuesday so we can also discuss activities for Monday 
 
 * Gerrit
 * Achim
+* Geert B.
 
