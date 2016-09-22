@@ -16,8 +16,8 @@ Many of us will stay until Tuesday so we can also discuss activities for Monday 
 
 * Gerrit (from approx. 20:30)
 * Achim (from 20:00)
-* Christophe
-* Matthieu
+* Christophe (from approx 21:00)
+* Matthieu (from approx 21:00)
 * Martin 
 
 ## People interested in convivial activities on Monday night
