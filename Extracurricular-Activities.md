@@ -29,8 +29,8 @@ Many of us will stay until Tuesday so we can also discuss activities for Monday 
 
 ```
 ¹ <p:input port="mouth" media-types="food/* drink/*"/>
-  <p:output port="mouth²" media-types="text/spoken-language"/>
-  <p:input port="ear" media-types="text/spoken-language"/>
+  <p:output port="mouth²" content-types="text/spoken-language"/>
+  <p:input port="ear" content-types="text/spoken-language"/>
 ² It is a static error (err:XS0011) to identify two ports 
   with the same name on the same step.
 ```
