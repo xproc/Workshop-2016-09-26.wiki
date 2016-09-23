@@ -18,14 +18,16 @@ Many of us will stay until Tuesday so we can also discuss activities for Monday 
 * Achim (from 20:00)
 * Christophe (from approx 21:00)
 * Matthieu (from approx 21:00)
-* Martin 
+* Martin
+* Romain (arriving at 23:15, but who knows...) 
 
 ## People interested in convivial activities on Monday night
 
 * Gerrit
 * Achim
 * Geert B.
-* Martin 
+* Martin
+* Romain 
 
 ```
 ¹ <p:input port="mouth" content-types="food/* drink/*"/>
