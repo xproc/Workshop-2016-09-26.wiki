@@ -20,6 +20,7 @@ Many of us will stay until Tuesday so we can also discuss activities for Monday 
 * Matthieu (from approx 21:00)
 * Martin
 * Romain (arriving at 23:15, but who knows...) 
+* Henry (due to arrive Schiphol 2115, so, maybe, 2200 at best?)
 
 ## People interested in convivial activities on Monday night
 
