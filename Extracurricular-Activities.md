@@ -21,6 +21,7 @@ Many of us will stay until Tuesday so we can also discuss activities for Monday 
 * Martin
 * Romain (arriving at 23:15, but who knows...) 
 * Henry (due to arrive Schiphol 2115, so, maybe, 2200 at best?)
+* Norm
 
 ## People interested in convivial activities on Monday night
 
@@ -29,6 +30,7 @@ Many of us will stay until Tuesday so we can also discuss activities for Monday 
 * Geert B.
 * Martin
 * Romain 
+* Norm (possibly, I have a telcon I need to attend for part of the evening)
 
 ```
 ¹ <p:input port="mouth" content-types="food/* drink/*"/>
