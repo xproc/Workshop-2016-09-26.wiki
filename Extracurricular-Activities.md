@@ -31,6 +31,7 @@ Many of us will stay until Tuesday so we can also discuss activities for Monday 
 * Martin
 * Romain 
 * Norm (possibly, I have a telcon I need to attend for part of the evening)
+* Henry
 
 ```
 ¹ <p:input port="mouth" content-types="food/* drink/*"/>
