@@ -57,6 +57,7 @@
        xproc11 branch.
        * Unify the small-fixes, variables-everywhere,
          and flowchart drafts
+       * ETA: October 2016
      * Group gazes at http://xproc.github.io/archived-specification/langspec/xproc20/head/xproc20/
 
 ## Implementor reports, V.next initiatives (Where’s the pain?)
@@ -80,6 +81,7 @@
   * Handling base URIs of documents
     * Often have to manually set the base URIs
   * Output port for validation results
+    * Already supported by p:validate-with-schematron
     * XML Schema/RELAX NG “reports” of validation
     * NVDL?
     * Unified reporting language for validation errors
@@ -97,10 +99,10 @@
     * `<p:input port="source" href="test.xml"/>`
     * `<p:input port="source" step="fred" port="secondary"/>`
     * Allow step and port attributes on steps?
-  * Make exproc: steps standard?
+  * Make exproc steps standard?
   * Solve interop issue for exproc steps
   * Extend p:unzip so that it can write to disk
-  * Properties/metadata co-pipe
+  * Document properties/metadata co-pipe
   * Can we get serialization information about
     secondary outputs from XSLT
     * Missing Saxonica API?
@@ -130,13 +132,14 @@
     * If?
   * Documents and sequences of documents flow through
     the pipeline; could we support the notion of “sets”
-    (nodes+names) flowing through the pipeline
+    (nodes+names) flowing through the pipeline?
     * Sets of documents are used in some publishing workflows
     * Output of a pipeline that is an entire website
   * A “resource manager”
     * Should there be some named local storage, with in
       the context of a pipeline (or set of pipeline)
       executions.
+    * Probably addressed by URI, among other things
   * Define p:collection() for the inputs to steps
     * So that you can operation on a group of inputs
   * XProc 1.1 can be based on XDM (XPath 2.0, 3.x?)
@@ -157,6 +160,17 @@
   * How important is backwards compatibility?
   * What about XQuery/XSLT 3.x?
   * What about XSLT 3.x streaming?
+  * What is the use case for binary?
+    * Adding binary files to ZIPs?
+  * Standard format for pipeline documentation
+    * Like JavaDoc
+    * Possible community project?
+  * Standard way of performing unit tests on pipelines
+    * Make the XProc test suite runner more stable and useful?
+  * Collect additional tests
+    * Create new test suite for 1.1
+  * ACTION: Jim to review the old XProc issues list
+    and make sure that any stragglers get caught
 
 ## XProc interop
   * See [XML London paper](http://xmllondon.com/2016/xmllondon-2016-proceedings.pdf) re: interop issues
@@ -165,6 +179,10 @@
     * Does p:store create the folder structure?
   * ACTION: Norm to create standard library for exproc steps
     * Does XML Calabash do something magic here?
+
+## Backwards compatibility
+  * Compatability is a goal; but not a requirement
+  * Backwards incompatibilities must be clearly documented
 
 ## Thinking about semantics: a dataflow VM / thoughts about streaming
   * Henry’s semantics work was about the 2.0 work.
@@ -180,8 +198,8 @@
           * A step is an operation on a pipeline
         * What does a step implementation look like?
           * There may be a variety of implementations depending on the other dimensions
-          * For input: Do you pull input or do you provide handlers for callbacks?
-          * For output: Do you want to push or be called?
+          * Do you pull input or do you provide handlers?
+          * Do you want to push or be called?
       * You start with a sequence of steps
         * Look at the set of implementations you have of those steps
         * “Compile” down to the set of implementations with appropriate shims
@@ -223,10 +241,76 @@
     * ACTION: Norm to convert pain points into Github issues
       * Are “github projects” relevant?
       * Gitter for xproc11 repo?
+      * ACTION: All to categorize issues as “addressed”
+        in the spec; add links as appropriate.
+        * ETA mid-November 2016
+      * ACTION: Henry to review issues and find relevant
+        working group minutes
     * Self-hosted “slack” for conversations
       * ACTION: Gerrit to send link
 
+# Step wish list
+  * ODBC/SQL step
+  * Working with RDF
+  * p:validate-rdf-schema
+  * p:validate-json-schema
+  * Long running pipeline that listens to a port?
+  * Interaction with the user on the command-line?
+  * p:until (repeat until no change)
+  * p:wait-for-change (to the result of an HTTP GET,
+    for example)
+
+# Review of open action items
+  * ACTION: Norm to rename the “archived-specification”
+    Github repository
+  * ACTION: Norm to republish the last XML drafts as “1.1”
+  * ACTION: Norm to setup xproc.org with Travis CI
+  * ACTION: Norm to create standard library for exproc steps
+  * ACTION: Norm to move xprocbook.com it to github
+  * ACTION: Ari/Nic weigh in on the current community group
+  * ACTION: Norm to turn the xproc repo into an org
+  * ACTION: Norm, in November, to revisit the prospect
+            of a workshop
+  * ACTION: Norm to convert pain points into Github issues
+  * ACTION: Henry to review issues and find relevant
+    working group minutes
+
+  Which actions need to be done before another meeting?
+
+  * New spec draft (ETA Oct)
+  * Issues created and categorized issues (ETA Nov)
+
+# Technical discussion
+
+  Henry reviews some “code phrases” from the working group.
+
+  * “Metadata pipe” (document properties)
+    * Everyone’s favorite problem with character entities:
+      they disappear after you read the document.
+      * How do you get `&uuml;` back in the output?
+    * The metadata pipe is a way of passing along information,
+      for example, that you’d like entities.
+    * Clearly generalizes to serialization options for
+      p:xslt outputs
+    * The media type also needs to be carried along
+    * So does the base URI
+    * This is all out-of-band information that you’d like
+      to travel with the document.
+    * Pipes should be two part: the data pipe and the
+      metadata pipe.
+    * In XProc 1.0, there are lots of things that don’t
+      change if you don’t touch them (the step definitions
+      tell you what is and isn’t changed).
+    * It’s a little harder to see how that extends to the
+      metadata: if you go through an XSLT step, then the
+      serialization options may have changed.
+    * Things that you do that change the base URI may not
+      obviously change the base URI in the metadata pipe.
+    * “Getting this right will take some work.”
+
 # Any other business?
+
+  * 
 
 # Meeting adjourned
 
