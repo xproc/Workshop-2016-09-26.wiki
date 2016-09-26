@@ -5,9 +5,6 @@
 
 # Agenda and notes
 
-( Norm is editing these and pasting them into the wiki
-  periodically )
-
 ## Welcome and introductions / agenda review
 
   * Round table, introductions
@@ -216,6 +213,7 @@
   * Data<2>Type [tutorial](https://www.data2type.de/xml-xslt-xslfo/xproc/xproc-einfuehrung/) is a good reference
   * Talk to Oxygen about adding support for Morgana XProc.
     * Common “shim” for XML Calabash and Morgana?
+  * How can we increase the diversity in the XProc community?
 
 ## Building a community / Keeping up the momentum: AKA “Then What?”
   * How do we translate excitement here into longer-term
@@ -310,9 +308,8 @@
 
 # Any other business?
 
-  * 
+  * Thanks to Steven Pemberton, CWI, and W3C.nl
+    for hosting us
 
 # Meeting adjourned
-
-Below here there be dragons
 
