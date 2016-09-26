@@ -1,7 +1,7 @@
 # Agenda
 
 ````
-09:00 - 10:00  Registration and light breakfast
+09:00 - 10:00  Registration
 10:00 - 10:30  Welcome and introductions / agenda review
 10:30 - 11:00  Where are we, where are we going? (Norm)
                Break
