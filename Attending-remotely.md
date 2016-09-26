@@ -1,4 +1,4 @@
-We are trying hangouts on my mobile phone to let you participat. Just mail me (Gerrit) your name on Google so that I can add you to the call.
+We are trying hangouts on my mobile phone to let you participate. Norm created a hangout that I joined: https://hangouts.google.com/call/ydt2bddtardz3jt3p7a37gz2eye 
 
 ***
 
