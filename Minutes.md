@@ -25,7 +25,7 @@
     December 2015 draft, before the WG shifted to
     thinking of an entirely new syntax
   * Hypothesis: *this* group of people would be most
-    interested in an XProc v.next that was still
+    interested in an XProc V.next that was still
     XML but fixed the most egregious problems.
     * Some support for this hypothesis
     * If XProc 1.0 didn’t exist, I’d prefer the direction
@@ -59,7 +59,7 @@
          and flowchart drafts
      * Group gazes at http://xproc.github.io/archived-specification/langspec/xproc20/head/xproc20/
 
-## Where’s the pain?
+## Implementor reports, V.next initiatives (Where’s the pain?)
   Many of the issues below were discussed by the WG.
   See http://www.w3.org/XML/XProc/2015/06/10-12-minutes
 
@@ -154,22 +154,80 @@
         <p:variable name="class" select="@class"/>
 
   * How important is backwards compatibility?
+  * What about XQuery/XSLT 3.x?
+  * What about XSLT 3.x streaming?
 
 ## XProc interop
-## Thinking about semantics: a dataflow VM?
-    * Henry’s semantics work was about the 2.0 work.
-      To the extent that we’ve refocused on 1.1, it’s
-      less relevant
-## Building a community
+  * See [XML London paper](http://xmllondon.com/2016/xmllondon-2016-proceedings.pdf) re: interop issues
+  * There’s a Calabash->Morgana pipeline
+  * Different interpretations of the specs
+    * Does p:store create the folder structure?
+  * ACTION: Norm to create standard library for exproc steps
+    * Does XML Calabash do something magic here?
+
+## Thinking about semantics: a dataflow VM / thoughts about streaming
+  * Henry’s semantics work was about the 2.0 work.
+    To the extent that we’ve refocused on 1.1, it’s
+    less relevant
+  * Henry presents background on Markup Technology pipelines
+  * Henry writes on the blackboard (yes, an actual blackboard!)
+    * Dimensions along which the components of pipelines vary
+      * What flows?
+        * Markup Technology: Infoset items, documents, sequences, sets
+      * How do they flow?
+        * What does a step look like?
+          * A step is an operation on a pipeline
+        * What does a step implementation look like?
+          * There may be a variety of implementations depending on the other dimensions
+          * Do you pull input or do you provide handlers?
+          * Do you want to push or be called?
+      * You start with a sequence of steps
+        * Look at the set of implementations you have of those steps
+        * “Compile” down to the set of implementations with appropriate shims
+        * Compiling establishes where the thread boundaries have to be
+  * ACTION: Henry to add his examples here.
+
 ## Lowering the barrier to entry
-## Implementor reports, V.next initiatives?
-    * What should we fix in 1.1
-    * What about XQuery/XSLT 3.x
-    * What about XSLT 3.x streaming
-## Thoughts about streaming implementations (HST)
-## Keeping up the momentum
+
+  * How to learn XProc? Cry. Or pray.
+  * Update and finish xprocbook.com?
+    * ACTION: Norm to move it to github, per xproc.org
+  * Roger Costello’s tutorial
+  * Examples on the xproc-dev mailing list
+  * Data<2>Type [tutorial](https://www.data2type.de/xml-xslt-xslfo/xproc/xproc-einfuehrung/) is a good reference
+  * Talk to Oxygen about adding support for Morgana XProc.
+    * Common “shim” for XML Calabash and Morgana?
+
+## Building a community / Keeping up the momentum: AKA “Then What?”
   * How do we translate excitement here into longer-term
-    progress on language specifications
+    progress on language specifications?
+  * The current W3C Community Group is very clearly
+    focused on the 2.0 work: Data Pipelining Use Cases
+    * Rename?
+    * Start another one?
+    * ACTION: Ari/Nic weigh in on the current community group
+  * We have a github repo for specs/notes/impl/etc.
+    * ACTION: Norm to turn the xproc repo into an org
+  * We have a wiki on the github repo
+  * Another workshop?
+    * General sense of “yes”
+    * Spec hackathon?
+    * Co-located with XML Prague?
+      * Proposal: Two days, in Leipzig 7/8 Feb 2017
+      * ACTION: Norm to raise this again in late November
+        * Publish actions and agendas
+    * Could we have (semi-)regular meetings, perhaps hangouts?
+      * Schedule when we have results/actions to discuss?
+    * Continue to use xproc-dev mailing list for communications
+    * ACTION: Norm to convert pain points into Github issues
+      * Are “github projects” relevant?
+      * Gitter for xproc11 repo?
+    * Self-hosted “slack” for conversations
+      * ACTION: Gerrit to send link
+
 # Any other business?
 
 # Meeting adjourned
+
+Below here there be dragons
+
