@@ -10,3 +10,5 @@
 * David Maus : dmaus @ dmaus.name
 * Geert Bormans : geert @ gbormans.telenet.be
 * Gerrit Imsieke : gerrit.imsieke @ le-tex.de
+
+GitHub project to test callFunction in Saxon-HE : https://github.com/cmarchand/saxon-test
