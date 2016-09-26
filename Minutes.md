@@ -1,6 +1,7 @@
 # Administrivia
 
-* Roll call: (see attendee list)
+* Roll call: see [attendee list](https://github.com/xproc/Workshop-2016-09-26/wiki/Attendees-list) and
+[remote attendees](https://github.com/xproc/Workshop-2016-09-26/wiki/Attending-remotely)
 
 # Agenda and notes
 
