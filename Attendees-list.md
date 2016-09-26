@@ -8,5 +8,5 @@
 * Henry Thompson : ht @ inf.ed.ac.uk
 * Achim Berndzen : achim.berndzen @ xml-project.com
 * David Maus : dmaus @ dmaus.name
-* Geert Bormans : geert @ gbormans.telnet.be
+* Geert Bormans : geert @ gbormans.telenet.be
 * Gerrit Imsieke : gerrit.imsieke @ le-tex.de
