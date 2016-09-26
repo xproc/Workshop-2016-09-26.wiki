@@ -180,8 +180,8 @@
           * A step is an operation on a pipeline
         * What does a step implementation look like?
           * There may be a variety of implementations depending on the other dimensions
-          * Do you pull input or do you provide handlers?
-          * Do you want to push or be called?
+          * For input: Do you pull input or do you provide handlers for callbacks?
+          * For output: Do you want to push or be called?
       * You start with a sequence of steps
         * Look at the set of implementations you have of those steps
         * “Compile” down to the set of implementations with appropriate shims
