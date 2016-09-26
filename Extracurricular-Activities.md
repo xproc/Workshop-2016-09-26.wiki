@@ -25,7 +25,6 @@ Many of us will stay until Tuesday so we can also discuss activities for Monday 
 
 ## People interested in convivial activities on Monday night
 
-* Gerrit
 * Achim
 * Geert B.
 * Martin
