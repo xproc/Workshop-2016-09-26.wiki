@@ -94,8 +94,8 @@
   * cx:message extension should be standardized
   * cx:eval extension should be standardized
   * Random syntactic simplifications
-    * <p:input port="source" href="test.xml"/>
-    * <p:input port="source" step="fred" port="secondary"/>
+    * `<p:input port="source" href="test.xml"/>`
+    * `<p:input port="source" step="fred" port="secondary"/>`
     * Allow step and port attributes on steps?
   * Make exproc: steps standard?
   * Solve interop issue for exproc steps
@@ -144,15 +144,16 @@
   * Can p:for-each/p:iteration-source and
     p:viewport/p:viewport-source be simplified
     * Remove redundancy?
-
+````
       <p:for-each>
         <p:iteration-source select="//section"/>
         <p:variable name="class" select="/section/@class"/>
-
+````
+````
       <p:for-each>
         <p:iteration-source select="//section" as="element()"/>
         <p:variable name="class" select="@class"/>
-
+````
   * How important is backwards compatibility?
   * What about XQuery/XSLT 3.x?
   * What about XSLT 3.x streaming?
