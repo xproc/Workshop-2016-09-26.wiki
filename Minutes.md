@@ -12,6 +12,22 @@
     * Some reports of success, some of failure
     * Learning curve is steep; documentation is lacking
 
+## Summary of new action items
+
+  * ~~ACTION: Norm to rename the “archived-specification”
+    Github repository~~
+  * ~~ACTION: Norm to republish the last XML drafts as “1.1”~~
+  * ~~ACTION: Norm to setup xproc.org with Travis CI~~
+  * ACTION: Norm to create standard library for exproc steps
+  * ACTION: Norm to move xprocbook.com it to github
+  * ACTION: Ari/Nic weigh in on the current community group
+  * ~~ACTION: Norm to turn the xproc repo into an org~~
+  * ACTION: Norm, in November, to revisit the prospect
+            of a workshop
+  * ACTION: Norm to convert pain points into Github issues
+  * ACTION: Henry to review issues and find relevant
+    working group minutes
+
 ## Where are we, where are we going?
 
   * Norm waffles on about the course of the WG.
@@ -259,19 +275,6 @@
     for example)
 
 # Review of open action items
-  * ACTION: Norm to rename the “archived-specification”
-    Github repository
-  * ACTION: Norm to republish the last XML drafts as “1.1”
-  * ACTION: Norm to setup xproc.org with Travis CI
-  * ACTION: Norm to create standard library for exproc steps
-  * ACTION: Norm to move xprocbook.com it to github
-  * ACTION: Ari/Nic weigh in on the current community group
-  * ACTION: Norm to turn the xproc repo into an org
-  * ACTION: Norm, in November, to revisit the prospect
-            of a workshop
-  * ACTION: Norm to convert pain points into Github issues
-  * ACTION: Henry to review issues and find relevant
-    working group minutes
 
   Which actions need to be done before another meeting?
 
